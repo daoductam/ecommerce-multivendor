@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Verification</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .header {
+            background-color: #10b981;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        .content {
+            padding: 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .btn-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn {
+            background-color: #10b981;
+            color: #ffffff !important;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: #059669;
+        }
+        .footer {
+            background-color: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .link-text {
+            font-size: 12px;
+            color: #9ca3af;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 th:text="${subject}">Verify Your Account</h1>
+        </div>
+        <div class="content">
+            <p>Hello Seller,</p>
+            <p>Welcome to <strong>TamDao E-commerce</strong>! To start selling, please verify your email address by clicking the button below:</p>
+            
+            <div class="btn-container">
+                <a th:href="${verificationUrl}" class="btn">Verify Account</a>
+            </div>
+            
+            <p>Or verify using this OTP: <strong th:text="${otp}"></strong></p>
+            
+            <p>If the button doesn't work, copy and paste this link into your browser:</p>
+            <p class="link-text" th:text="${verificationUrl}">http://localhost:3000/verify/...</p>
+            
+            <p>Best regards,<br>TamDao Team</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 TamDao E-commerce. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

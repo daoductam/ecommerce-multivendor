@@ -1,0 +1,58 @@
+============================================================
+BAT DAU TAO DU LIEU SAN PHAM MAU
+============================================================
+[OK] Ket noi MySQL thanh cong!
+Seller ID: 1
+------------------------------------------------------------
+Starting product ID: 3
+Dang tao san pham cho: Ao Thun (men_tshirts)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Ao So Mi Thuong (men_casual_shirts)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Ao So Mi Lich Su (men_formal_shirts)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Ao Khoac (men_jackets)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Quan Jeans (men_jeans)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Quan Short (men_shorts)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Quan Boxer (men_boxers)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Giay Thuong (men_casual_shoes)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Giay Sneakers (men_sneakers)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Bo Kurtas Suit (women_kurtas_suits)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Ao Kurtis Tunics (women_kurtis_tunics)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Vay Dam (women_dresses)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Ao Kieu Ao Thun (women_tops)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Quan Jeans Nu (women_jeans)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Giay Cao Got (women_heels)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Giay Bet Nu (women_flats)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Dien Thoai (electronics_mobiles)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Laptop (electronics_laptops)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Tai Nghe (electronics_audio)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Nha Thong Minh (electronics_smart_home)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Noi That Phong Khach (home_living_room)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Nha Bep (home_kitchen)
+   -> Da tao 20 san pham
+Dang tao san pham cho: Trang Tri Nha Cua (home_decor)
+   -> Da tao 20 san pham
+------------------------------------------------------------
+HOAN THANH! Tong so san pham da tao: 460
+So danh muc: 23
+============================================================
+Da dong ket noi database

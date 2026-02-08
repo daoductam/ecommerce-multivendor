@@ -1,0 +1,12 @@
+============================================================
+Traceback (most recent call last):
+  File "D:\Java Study\Projects\Ecommerce_Multivendor\ecommerce-multivendor\seed_products.py", line 417, in <module>
+    main()
+    ~~~~^^
+  File "D:\Java Study\Projects\Ecommerce_Multivendor\ecommerce-multivendor\seed_products.py", line 366, in main
+    print("\U0001f680 B\u1eaeT \u0110\u1ea6U T\u1ea0O D\u1eee LI\u1ec6U S\u1ea2N PH\u1ea8M M\u1eaaU")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>

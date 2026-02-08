@@ -1,0 +1,6 @@
+.custome-border {
+  border-width: 9px;
+  border-style: solid;
+  border-color: rgb(253, 58, 91) rgb(99, 99, 99) rgb(253, 58, 91)
+    rgb(99, 99, 99);
+}
